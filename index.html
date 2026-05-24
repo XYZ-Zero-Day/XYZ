@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>XYZ STORE - List Produk</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;700&display=swap');
+
+        :root {
+            --bg-color: #0d1117;
+            --text-color: #e6edf3;
+            --accent-color: #58a6ff;
+            --box-bg: #161b22;
+            --border-glow: 0 0 10px rgba(88, 166, 255, 0.3);
+        }
+
+        body {
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            font-family: 'JetBrains Mono', monospace;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            margin: 0;
+            padding: 20px;
+            box-sizing: border-box;
+        }
+
+        .container {
+            width: 100%;
+            max-width: 450px;
+            background-color: var(--box-bg);
+            border: 1px solid #30363d;
+            border-radius: 12px;
+            padding: 25px;
+            box-shadow: var(--border-glow);
+        }
+
+        .header {
+            text-align: center;
+            margin-bottom: 25px;
+            border-bottom: 2px solid var(--accent-color);
+            padding-bottom: 15px;
+        }
+
+        .header h1 {
+            font-size: 1.5rem;
+            margin: 0;
+            color: var(--accent-color);
+            text-shadow: 0 0 5px rgba(88, 166, 255, 0.5);
+        }
+
+        .header p {
+            margin: 5px 0 0;
+            font-size: 0.9rem;
+            color: #8b949e;
+        }
+
+        .section {
+            margin-bottom: 20px;
+            border: 1px solid #30363d;
+            border-radius: 8px;
+            overflow: hidden;
+        }
+
+        .section-title {
+            background-color: rgba(88, 166, 255, 0.1);
+            color: var(--accent-color);
+            padding: 10px 15px;
+            font-weight: bold;
+            font-size: 1rem;
+            border-bottom: 1px solid #30363d;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .list {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+        }
+
+        .list li {
+            padding: 10px 15px;
+            border-bottom: 1px solid #21262d;
+            display: flex;
+            justify-content: space-between;
+            font-size: 0.9rem;
+        }
+
+        .list li:last-child {
+            border-bottom: none;
+        }
+
+        .list li span.price {
+            color: #3fb950;
+            font-weight: bold;
+        }
+
+        .note-box {
+            background: linear-gradient(145deg, #161b22, #0d1117);
+            border: 1px dashed var(--accent-color);
+            border-radius: 8px;
+            padding: 15px;
+            margin-bottom: 25px;
+            font-size: 0.85rem;
+            line-height: 1.6;
+        }
+
+        .note-box h3 {
+            margin: 0 0 10px 0;
+            color: var(--accent-color);
+            text-align: center;
+            font-size: 1rem;
+        }
+
+        .btn-wa {
+            display: block;
+            width: 100%;
+            background-color: #238636;
+            color: white;
+            text-align: center;
+            padding: 15px;
+            border-radius: 8px;
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 1rem;
+            transition: all 0.3s ease;
+            box-sizing: border-box;
+            border: 1px solid #2ea043;
+        }
+
+        .btn-wa:hover {
+            background-color: #2ea043;
+            box-shadow: 0 0 15px rgba(46, 160, 67, 0.4);
+            transform: translateY(-2px);
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <!-- Header -->
+        <div class="header">
+            <h1>✦ XYZ STORE ✦</h1>
+            <p>🛍️ LIST PRODUK 🛍️</p>
+        </div>
+
+        <!-- Sewa Bot -->
+        <div class="section">
+            <div class="section-title">🤖 SEWA BOT</div>
+            <ul class="list">
+                <li><span>➤ 2 Bulan</span> <span class="price">5K</span></li>
+                <li><span>➤ 4 Bulan</span> <span class="price">10K</span></li>
+                <li><span>➤ 6 Bulan</span> <span class="price">15K</span></li>
+                <li><span>➤ 8 Bulan</span> <span class="price">20K</span></li>
+                <li><span>➤ 12 Bulan</span> <span class="price">25K</span></li>
+            </ul>
+        </div>
+
+        <!-- Nokos -->
+        <div class="section">
+            <div class="section-title">🌍 NOKOS</div>
+            <ul class="list">
+                <li><span>🇻🇪 Venezuela</span> <span class="price">15K</span></li>
+                <li><span>🇷🇺 Rusia</span> <span class="price">20K</span></li>
+                <li><span>🇫🇮 Finlandia</span> <span class="price">15K</span></li>
+                <li><span>🇮🇩 Indonesia</span> <span class="price">8K</span></li>
+                <li><span>🇹🇯 Tajikistan</span> <span class="price">12K</span></li>
+                <li><span>🇺🇸 Amerika</span> <span class="price">8K</span></li>
+            </ul>
+        </div>
+
+        <!-- Notes -->
+        <div class="note-box">
+            <h3>✦ NOTE ✦</h3>
+            <div>✨ Fast Respon</div>
+            <div>✨ Aman & Trusted</div>
+            <div>✨ Harga Friendly</div>
+        </div>
+
+        <!-- Call to Action -->
+        <!-- 6285183122570 adalah nomor yang kamu berikan dengan kode negara ID -->
+        <a href="https://wa.me/6285183122570?text=Halo%20Admin%20XYZ%20STORE,%20saya%20minat%20order..." class="btn-wa" target="_blank">
+            💬 Langsung Chat Admin 🛒
+        </a>
+    </div>
+
+</body>
+  </html>
